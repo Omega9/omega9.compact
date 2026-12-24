@@ -1,0 +1,8 @@
+{
+  "id": "omega9.compact",
+  "type": "layout",
+  "title": "Compact",
+  "description": "Bar with smaller spacing between widgets (spacing 6)",
+  "version": 1,
+  "released": "2026-12-24"
+}
